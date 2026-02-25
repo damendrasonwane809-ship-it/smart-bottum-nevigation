@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(17, 16, 16);
+    font-family: 'Roboto', sans-serif;
+}
+.navigationbar{
+    position: relative;
+    width: 360px;
+    height: 75px;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+.navigationbar ul{
+    display: flex;
+    width: 100%;
+        position: relative;
+}
+.navigationbar ul li{
+    position: relative;
+    list-style: none;
+    width: 72px;
+    height: 72px;
+   z-index: 1;
+}
+.navigationbar ul li a{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     flex-direction: column;
+    width: 100%;
+    height: 100%;
+   text-decoration: none;
+}
+.icon{
+    font-size: 1.6em;
+    color: #1e272e;
+    transition: .4s ease;
+}
+
+.text{
+    position:absolute;
+    font-size:.75em;
+    color:white;
+    opacity:0;
+    transform:translateY(20px);
+    transition:.4s ease;
+}
+
+.navigationbar ul li:hover a .icon{
+    transform: translateY(-30px);
+}
+
+.navigationbar ul li:hover a .text{
+    opacity: 1;
+    transform: translateY(10px);
+}
+.indicator{
+    position: absolute;
+    top: -50%;
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, red,red);
+    border-radius: 50%;
+    border: 6px solid #1e272e;
+    transition: all .4s ease;
+    opacity: 0;
+
+}
+
+.navigationbar{
+  span{
+    font-size: 25px;
+  }
+}
+
+.navigationbar:hover .indicator{
+    opacity: 1;
+}
+.navigationbar ul li:nth-child(1):hover ~ .indicator{
+    transform: translateX(0);
+}
+.navigationbar ul li:nth-child(2):hover ~ .indicator{
+    transform: translateX(72px);
+}
+.navigationbar ul li:nth-child(3):hover ~ .indicator{
+    transform: translateX(144px);
+}
+.navigationbar ul li:nth-child(4):hover ~ .indicator{
+    transform: translateX(216px);
+}
+.navigationbar ul li:nth-child(5):hover ~ .indicator{
+    transform: translateX(288px);
+}
